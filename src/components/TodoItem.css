@@ -71,3 +71,56 @@
     background:#d1d5db;
 
 }
+
+.todo-item .left {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    margin-right: 10px;
+}
+
+.todo-item .buttons[hidden] {
+    display: none;
+}
+
+.task-editor {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    width: 100%;
+}
+
+.task-editor input {
+    flex: 1 1 12rem;
+    min-width: 0;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.task-editor button {
+    background: #e5e7eb;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.task-editor button[type="submit"] {
+    background: #2563eb;
+    color: white;
+}
+
+.task-editor button:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+}
+
+@media (max-width: 440px) {
+    .task-editor input {
+        flex-basis: 100%;
+    }
+
+    .task-editor button {
+        flex: 1;
+    }
+}
